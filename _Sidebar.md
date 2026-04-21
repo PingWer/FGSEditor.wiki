@@ -3,7 +3,7 @@
 - [[Home]]
 - [[Prerequisites and Dependencies|Prerequisites & Dependencies]]
 - [[User Interface and Workflow|User Interface & Workflow]]
-  - [[Static Editor|User-Interface-and-Workflow#the static editor (single event)]]
+  - [[Static Editor|User-Interface-and-Workflow#the-static-editor-single-event]]
   - [[Dynamic Timeline|User-Interface-and-Workflow#the-dynamic-timeline-multi-event]]
   - [[Video Integration|User-Interface-and-Workflow#video-integration]]
 - [[Core Technical Concepts|Core Technical Concepts]]
