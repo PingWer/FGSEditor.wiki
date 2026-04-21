@@ -19,4 +19,3 @@ Indicated by a **bright red** `ar_coeff_shift` box in the Sidebar.
 
 ## 3. Chroma Grain & Linking
 *   **Avoid Chroma Noise/Grain**: Generally, it is best to avoid chroma noise (`sCb`/`sCr`) unless required for a specific artistic look. In most cases, especially for **Animated Content**, chroma noise should be avoided as it can introduce unnatural color variations.
-*   **Chroma Linking**: if you do use chroma grain, enable the `chroma_from_luma` flag to ensure grain intensity follows luminance changes naturally.
