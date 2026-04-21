@@ -11,6 +11,6 @@
   - [[Photon Noise|Core-Technical-Concepts#2-photon-noise-model]]
   - [[Grain Seeds|Core-Technical-Concepts#3-grain-seeds]]
 - [[Stability-&--Clipping-Warnings|Stability & Clipping Warnings]]
-  - [[Grain Clipping|Stability-&--Clipping-Warnings#1-grain-clipping-unsafe-preset]]
+  - [[Grain Clipping|Stability-&--Clipping-Warnings#1. Grain Clipping ("Unsafe Preset")]]
   - [[AR Stability|Stability-&--Clipping-Warnings#2-ar-filter-stability-ar-shift-warning]]
 - [[Shortcuts-&-Controls-Reference|Shortcuts & Controls Reference]]
