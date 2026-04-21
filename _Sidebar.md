@@ -1,6 +1,6 @@
 ### 📖 Navigation
 
-- [[Home]]
+- # [[Home]]
 - [[Prerequisites-&-Dependencies|Prerequisites & Dependencies]]
 - [[User-Interface-&-Workflow|User Interface & Workflow]]
   - [[Static Editor|User-Interface-&-Workflow#the-static-editor-single-event]]
