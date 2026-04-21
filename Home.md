@@ -2,15 +2,6 @@
 
 FGSEditor is a professional-grade graphical interface designed for creating, editing, and managing **Film Grain Synthesis (FGS)** for the AV1 video codec. It provides an intuitive environment for technical users, colorists, and enthusiasts to fine-tune synthesized grain parameters with surgical precision.
 
-## 📖 Navigation
-- [[Prerequisites & Dependencies]]
-- [[User Interface & Workflow]]
-- [[Core Technical Concepts]]
-- [[Stability & Clipping Warnings]]
-- [[Shortcuts & Controls Reference]]
-
----
-
 ### What is Film Grain Synthesis (AFGS1)?
 
 **AOMedia Film Grain Synthesis (AFGS1)** is a standardized specification that defines a mathematical model for representing and synthesizing film grain. Unlike traditional noise reduction or grain management, AFGS1 provides a normative way to describe grain through metadata.
