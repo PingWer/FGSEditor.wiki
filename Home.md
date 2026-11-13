@@ -9,6 +9,7 @@ This wiki is designed to guide you through the complex world of synthetic grain,
 3. **[3. How FGS Works](https://github.com/PingWer/FGSEditor/wiki/3.-How-FGS-Works)**: A deep dive into the underlying mathematics, spatial grids, and stability limits.
 4. **[4. FGSEditor Overview](https://github.com/PingWer/FGSEditor/wiki/4.-FGSEditor-Overview)**: Discover how FGSEditor simplifies all the complex processes described in the previous pages.
 5. **[5. Prerequisites & Shortcuts](https://github.com/PingWer/FGSEditor/wiki/5.-Prerequisites-&-Shortcuts)**: Ensure your system is ready and master the interface shortcuts.
+6. **[6. Photon Noise Model & Radiometry](https://github.com/PingWer/FGSEditor/wiki/6.-Photon-Noise-Model-&-Radiometry)**: In-depth physical foundations, radiometric formulas, sensor standards, and the methodology disclaimer behind the automated photon noise generator.
 
 ### Where to find us?
 You can talk to us directly (@PingWer74 and @Man3500) on the [AV1 Weeb Edition Discord server](https://discord.gg/2t2PgrAW). There, you will find a wealth of information about AV1, alongside developers of various other tools and forks. It's the perfect place to connect, whether you are an experienced encoder or a beginner looking to learn.
