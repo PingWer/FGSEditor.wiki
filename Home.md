@@ -4,11 +4,11 @@ FGSEditor is a professional-grade graphical interface designed for creating, edi
 
 This wiki is designed to guide you through the complex world of synthetic grain, from the fundamental concepts to the advanced usage of FGSEditor. To get the most out of it, we recommend reading the pages in order:
 
-1. **[1. Introduction to FGS](https://github.com/PingWer/FGSEditor/wiki/1.-Introduction-to-FGS)**: Understand what synthetic grain is and its pros and cons compared to traditional noise.
+1. **[1. Introduction to FGS](https://github.com/PingWer/FGSEditor/wiki/1.-Introduction-to-FGS)**: Understand synthetic grain fundamentals, Static vs. Dynamic (table structure vs. per-frame seed movement), and the practical reality of AFGS1 in HEVC.
 2. **[2. FGS Table Structure](https://github.com/PingWer/FGSEditor/wiki/2.-FGS-Table-Structure)**: Learn the exact syntax of the `filmgrn1` format and every parameter it contains.
 3. **[3. How FGS Works](https://github.com/PingWer/FGSEditor/wiki/3.-How-FGS-Works)**: A deep dive into the underlying mathematics, spatial grids, and stability limits.
-4. **[4. FGSEditor Overview](https://github.com/PingWer/FGSEditor/wiki/4.-FGSEditor-Overview)**: Discover how FGSEditor simplifies all the complex processes described in the previous pages.
-5. **[5. Prerequisites & Shortcuts](https://github.com/PingWer/FGSEditor/wiki/5.-Prerequisites-&-Shortcuts)**: Ensure your system is ready and master the interface shortcuts.
+4. **[4. FGSEditor Overview](https://github.com/PingWer/FGSEditor/wiki/4.-FGSEditor-Overview)**: Automated FGS generation, why post-optimization of automated tool output is critical, and the complete editor workflow.
+5. **[5. Prerequisites & Shortcuts](https://github.com/PingWer/FGSEditor/wiki/5.-Prerequisites-&-Shortcuts)**: Ensure your system is ready with `regrain`, FFmpeg, and master the interface shortcuts.
 6. **[6. Photon Noise Model & Radiometry](https://github.com/PingWer/FGSEditor/wiki/6.-Photon-Noise-Model-&-Radiometry)**: In-depth physical foundations, radiometric formulas, sensor standards, and the methodology disclaimer behind the automated photon noise generator.
 
 ### Where to find us?
